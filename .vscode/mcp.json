@@ -1,0 +1,15 @@
+{
+	"servers": {
+		"Weather Service": {
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"-y",
+				"tsx",
+				"mcp-weather-server/main.ts"
+			],
+			"cwd": "/Users/davidgarcia/Documents/Labo temporal Mac/Proyectos/MCP server"
+		}
+	},
+	"inputs": []
+}

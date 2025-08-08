@@ -1,0 +1,14 @@
+{
+	"servers": {		
+		"My Weeather MCP server": {
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"-y",
+				"tsx",
+				"main.ts"
+			]
+		}
+	},
+	"inputs": []
+}
